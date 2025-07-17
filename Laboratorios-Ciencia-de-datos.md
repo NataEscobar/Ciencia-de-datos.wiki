@@ -21,7 +21,7 @@
     <li>Guarda tu script y entrega según lo que indique tu docente.</li>
   </ol>
 
-  <h2>🧷 Contexto del ejercicio</h2>
+  <h2> Contexto del ejercicio</h2>
   <p>Estás trabajando en una consultora que recopila y analiza información de estudiantes. Tu tarea es simular una base de datos con sus características y analizarla usando R.</p>
 
   <h2> Ejercicios</h2>
