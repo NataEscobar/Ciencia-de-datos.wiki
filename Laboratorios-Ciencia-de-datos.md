@@ -6,14 +6,14 @@
 </head>
 <body style="font-family: Arial, sans-serif; line-height: 1.6;">
 
-  <h1>🧪 Taller 1: Primeros pasos con R — Laboratorio aplicado</h1>
+  <h1> Taller 1: Primeros pasos con R — Laboratorio aplicado</h1>
 
   <p><strong>Duración estimada:</strong> 1.5 a 2 horas</p>
 
-  <h2>🎯 Objetivo</h2>
+  <h2> Objetivo</h2>
   <p>Fortalecer la familiaridad con RStudio mediante la creación de objetos, uso de funciones, manipulación de vectores y estructuras básicas de datos.</p>
 
-  <h2>📋 Instrucciones</h2>
+  <h2> Instrucciones</h2>
   <ol>
     <li>Crea un nuevo proyecto en RStudio llamado <strong>Taller_R_basico</strong>.</li>
     <li>Dentro del proyecto, crea una carpeta <code>scripts</code> y guarda tu archivo <code>taller1.R</code>.</li>
@@ -24,7 +24,7 @@
   <h2>🧷 Contexto del ejercicio</h2>
   <p>Estás trabajando en una consultora que recopila y analiza información de estudiantes. Tu tarea es simular una base de datos con sus características y analizarla usando R.</p>
 
-  <h2>🧩 Ejercicios</h2>
+  <h2> Ejercicios</h2>
 
   <h3>1. Objetos y operaciones básicas</h3>
   <ul>
@@ -106,7 +106,7 @@
     </li>
   </ul>
 
-  <h2>✅ Entregables</h2>
+  <h2> Entregables</h2>
   <ul>
     <li>Script <code>taller1.R</code> completo y comentado.</li>
     <li>Archivo <code>.RData</code> o captura del entorno si usaste proyecto.</li>
