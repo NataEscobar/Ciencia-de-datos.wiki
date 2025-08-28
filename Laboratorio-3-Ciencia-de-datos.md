@@ -328,13 +328,6 @@ median(datos$horas_lectura)
 3. ¿Qué nos enseña la moda sobre la composición de género en la muestra?
 4. Imagina que en tu universidad el promedio de horas de lectura es menor: ¿qué implicaciones culturales podría tener esta diferencia?
 
----
-
-¡Perfecto! 🙌
-Aquí te dejo **solo el agregado de media recortada y media ponderada** en **Markdown puro**, listo para complementar tu sección de tendencia central:
-
----
-
 ````markdown
 ## 3.6 Media recortada  
 
@@ -364,12 +357,6 @@ mean(datos$horas_lectura, trim = 0.2)
 * En **lectura recreativa**, la media recortada apenas cambia (5.8 frente a 6), lo que sugiere que en esta variable no hay tantos casos extremos.
 * Esto puede compararse con la realidad: en estudios locales ficticios, se ha visto que **un 10% de jóvenes universitarias en Cali dedican más de 25 horas al cuidado**, lo cual influye fuertemente en el promedio general.
 
----
-
-¡Muy bien, Natalia! 🙌
-Te detallo mejor la **media ponderada** en Markdown, con explicación clara de cómo la calculamos en el ejemplo y en qué contextos se usa.
-
----
 
 ````markdown
 ## 3.7 Media ponderada  
@@ -439,13 +426,6 @@ Ejemplo inventado: estudiantes de 25 a 30 años en Cali participan más en **clu
 * **Economía**: calcular un índice de precios al consumidor (IPC), donde cada producto tiene un peso distinto según su importancia en la canasta familiar.
 * **Investigación social**: dar más peso a ciertos grupos de interés (por ejemplo, líderes comunitarios frente a población general).
 
-
-¡Perfecto, Natalia! 🙌
-Entiendo: no basta con mostrar el código y la interpretación final, sino que hay que **explicar paso a paso cómo llegamos a esos gráficos** para que los estudiantes lo puedan **replicar y entender**.
-
-Aquí te reescribo la parte de **visualización de medidas de tendencia central** en **Markdown**, con explicaciones detalladas de cómo se construye cada gráfico, por qué usamos ciertos elementos (`geom_histogram`, `geom_vline`, etc.) y qué significa lo que aparece en la visualización.
-
----
 
 ## 3.8 Visualización de medidas de tendencia central  
 
@@ -554,11 +534,6 @@ En un contexto ficticio local: en facultades de humanidades de Cali, cerca del *
 3. ¿Por qué el gráfico de barras es más intuitivo que el cálculo numérico de la moda en variables categóricas?
 4. ¿Qué otras variables de tu propia base podrías visualizar de esta forma para reforzar lo aprendido?
 
-¡Excelente, Natalia! 🙌
-Sigamos con la **sección de medidas de dispersión**, paso a paso, clara para estudiantes de humanidades y en formato **Markdown** listo para tu wiki de GitHub.
-
----
-
 # 4. Medidas de dispersión  
 
 Mientras que las **medidas de tendencia central** (media, mediana, moda) nos dicen **dónde se concentran los datos**, las **medidas de dispersión** nos muestran **qué tanto varían**.  
@@ -599,17 +574,6 @@ min_cuidado; max_cuidado; rango_cuidado
 Si el mínimo es 0 y el máximo 36 horas, el rango es **36 horas**.
 Esto significa que hay estudiantes que **no dedican tiempo al cuidado** y otros que dedican casi una jornada laboral completa a la semana.
 
----
-
-¡Perfecto, Natalia! 🙌
-Vamos a enriquecer la sección de **dispersión** agregando dos medidas más que son muy útiles y fáciles de explicar a estudiantes de humanidades:
-
-* **Desviación media absoluta (DMA o MAD)**
-* **Varianza** (con un poco más de detalle, porque ya la nombramos pero la pasamos rápido).
-
-Aquí te paso la actualización en **Markdown** lista para tu wiki:
-
----
 
 ````markdown
 # 4. Medidas de dispersión (complemento)  
@@ -730,10 +694,6 @@ iqr_lectura
 * Coeficiente de variación (CV): dispersión relativa a la media, útil para comparar variables distintas.
 * IQR: dispersión del 50% central, robusta a valores extremos.
 
-¡Perfecto, Natalia! 🙌
-Vamos a darle un cierre visual a la sección de dispersión. Siguiendo tu instrucción, lo que voy a hacer es **continuar desde el punto 4.8** para que quede ordenado. Te armo la parte en **Markdown** lista para tu wiki en GitHub, con explicaciones paso a paso para que los estudiantes entiendan cómo se construyen y cómo leerlas.
-
----
 
 ## 4.8 Visualización de las medidas de dispersión  
 
@@ -838,10 +798,6 @@ Con estos gráficos podemos observar lo siguiente (ejemplo inventado):
 * En las **horas de lectura**, la dispersión es más moderada: la mayoría se concentra cerca de la media, aunque siempre hay estudiantes que leen mucho más de lo esperado.
 * El **violín** permite ver esas concentraciones de manera visual, mostrando que las responsabilidades de cuidado están mucho más desigualmente distribuidas que los hábitos de lectura.
 
-¡Excelente, Natalia! 🚀
-Ahora armamos la sección **5. Distribución de datos** en **Markdown**, pensada para tus estudiantes de humanidades: con código paso a paso, visualizaciones, explicaciones de cómo se construyen y ejemplos inventados para interpretación.
-
----
 
 # 5. Distribución de datos  
 
@@ -970,10 +926,6 @@ La distribución de los datos nos permite ver más allá de los promedios:
 * En las **horas de cuidado**, la distribución es asimétrica y con alta curtosis: muchos estudiantes dedican pocas horas, pero unos pocos cargan con una gran cantidad de tiempo, lo cual evidencia desigualdades en las responsabilidades de cuidado.
 
 
-¡Perfecto, Natalia! 🚀
-Entonces rehacemos esta sección usando **`dplyr`** para que tus estudiantes aprendan a agrupar y calcular medidas de forma eficiente. Te dejo la versión en **Markdown** lista para GitHub Wiki, con ejemplos, salidas esperadas y explicaciones detalladas.
-
----
 
 # 6. Tablas y medidas para variables categóricas con `dplyr`
 
@@ -1149,13 +1101,6 @@ Este gráfico permite ver proporciones en lugar de cantidades absolutas, facilit
 En el contexto de humanidades y ciencias sociales, este tipo de análisis es muy útil para evidenciar **diferencias de género, cohorte, o lugar de residencia**, de forma clara y replicable.
 
 
-¡Perfecto, Natalia! 🙌
-Entiendo: lo que necesitas es un **ejercicio abierto**, bien planteado, pero sin darles ya las respuestas ni interpretaciones, para que sean ellos quienes hagan el análisis, obtengan sus resultados y los contrasten.
-
-Aquí te paso el texto listo en **Markdown** para que lo copies directo en la wiki de GitHub:
-
----
-
 # 7. Ejercicio aplicado de análisis
 
 En este ejercicio final vas a poner en práctica lo aprendido. La idea es **replicar el análisis paso a paso** y luego **contrastar los resultados** con información externa inventada (pero inspirada en fuentes como el DANE).  
@@ -1227,3 +1172,7 @@ datos_nacionales
 2. Interpreta tus resultados en tus propias palabras. La idea es que entregues un informe de contraste de resultados.
 3. Plantea **una hipótesis sociológica** que explique las diferencias encontradas.
 4. Todo el ejercicio debes hacerlo en markdown, debes entregar dos archivos el editable `.rmd`y el `html`
+
+
+
+
