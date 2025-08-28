@@ -771,11 +771,11 @@ El gráfico de violín combina el boxplot con una estimación de la **densidad**
 
 ```r
 # Gráfico de violín para horas de lectura
-ggplot(datos, aes(y = horas_lectura)) +
-  geom_violin(fill = "lightblue", alpha = 0.6) +
+ggplot(datos, aes(x = "", y = horas_lectura)) +
+  geom_violin(fill = "lightblue", alpha = 0.6, trim = FALSE) +
   geom_boxplot(width = 0.1, fill = "white") +
   labs(title = "Distribución de horas de lectura (violín + caja)",
-       y = "Horas de lectura por semana") +
+       x = NULL, y = "Horas de lectura por semana") +
   theme_minimal()
 ```
 
