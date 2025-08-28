@@ -328,7 +328,7 @@ median(datos$horas_lectura)
 3. ¿Qué nos enseña la moda sobre la composición de género en la muestra?
 4. Imagina que en tu universidad el promedio de horas de lectura es menor: ¿qué implicaciones culturales podría tener esta diferencia?
 
-````markdown
+
 ## 3.6 Media recortada  
 
 La **media recortada** elimina un porcentaje de los valores más extremos (superiores e inferiores) antes de calcular el promedio.  
@@ -358,7 +358,6 @@ mean(datos$horas_lectura, trim = 0.2)
 * Esto puede compararse con la realidad: en estudios locales ficticios, se ha visto que **un 10% de jóvenes universitarias en Cali dedican más de 25 horas al cuidado**, lo cual influye fuertemente en el promedio general.
 
 
-````markdown
 ## 3.7 Media ponderada  
 
 La **media ponderada** es un promedio en el que cada valor no tiene la misma importancia, sino que se le asigna un **peso**.  
@@ -575,7 +574,7 @@ Si el mínimo es 0 y el máximo 36 horas, el rango es **36 horas**.
 Esto significa que hay estudiantes que **no dedican tiempo al cuidado** y otros que dedican casi una jornada laboral completa a la semana.
 
 
-````markdown
+
 # 4. Medidas de dispersión (complemento)  
 
 Además del rango, la desviación estándar, el coeficiente de variación y el rango intercuartílico, existen otras medidas que también nos ayudan a entender la variabilidad de los datos.  
