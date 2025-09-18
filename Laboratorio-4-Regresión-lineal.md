@@ -1,37 +1,3 @@
-<!DOCTYPE html>
-<html lang="es">
-<head>
-  <meta charset="UTF-8">
-  <title>Taller de Correlación y Regresión Lineal en Elecciones</title>
-  <style>
-    body {
-      font-family: Arial, sans-serif;
-      margin: 40px;
-      line-height: 1.6;
-      color: #333;
-    }
-    h1, h2, h3 {
-      color: #003366;
-    }
-    code {
-      background-color: #f4f4f4;
-      padding: 2px 6px;
-      border-radius: 3px;
-      font-family: monospace;
-    }
-    pre {
-      background-color: #f4f4f4;
-      padding: 12px;
-      border-radius: 5px;
-      overflow-x: auto;
-    }
-    ul {
-      margin-bottom: 20px;
-    }
-  </style>
-</head>
-<body>
-
 <h1>Taller de Correlación y Regresión Lineal en Elecciones</h1>
 
 <h2>Contexto</h2>
