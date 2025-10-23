@@ -151,12 +151,3 @@ STM |   |  
 </li>
 </ol>
 <hr>
-<h2>Entrega</h2>
-<p>Sube al repositorio los siguientes archivos:</p>
-<pre><code>/taller_texto/
-├── data/
-│   └── teletrabajo.csv
-└── README.md  (este documento)
-</code></pre>
-<p>Los resultados, interpretaciones o gráficas se discutirán en clase.</p>
-<hr>
