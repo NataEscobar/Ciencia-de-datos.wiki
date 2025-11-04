@@ -1,4 +1,3 @@
-````markdown
 # Laboratorio 7. Opiniones sobre cambio climático – análisis de texto y dashboard
 
 ## 🎯 Objetivo
