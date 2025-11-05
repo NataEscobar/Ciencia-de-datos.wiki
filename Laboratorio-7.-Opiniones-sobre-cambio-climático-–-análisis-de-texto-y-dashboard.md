@@ -174,3 +174,4 @@ output:
 ---
 </code></pre>
 
+<p>Crea el dashboard con la estructura que mejor te parezca (que sea lindo y me haga llorar de la emoción)<br>
