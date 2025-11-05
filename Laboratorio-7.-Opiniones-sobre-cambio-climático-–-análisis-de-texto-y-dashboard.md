@@ -174,11 +174,3 @@ output:
 ---
 </code></pre>
 
-<p><strong>Estructura sugerida:</strong></p>
-
-<pre><code>Row {data-height=200}
--------------------------------------
-### Resumen general
-```{r}
-valueBox(value = nrow(textos), caption = "Número de opiniones")
-valueBox(value = length(unique(limpio$palabra)), caption = "Palabras únicas")
